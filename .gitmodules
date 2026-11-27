@@ -1,0 +1,12 @@
+[submodule "worldmodels/src/fastframes"]
+	path = worldmodels/src/fastframes
+	url = https://github.com/apple-aiml-research/ml-fastframes.git
+[submodule "worldmodels/src/lingbot-world-v2"]
+	path = worldmodels/src/lingbot-world-v2
+	url = https://github.com/robbyant/lingbot-world-v2.git
+[submodule "worldmodels/src/edenlive"]
+	path = worldmodels/src/edenlive
+	url = https://github.com/VAST-AI-Research/EdenLive.git
+[submodule "worldmodels/src/matrix-game"]
+	path = worldmodels/src/matrix-game
+	url = https://github.com/SkyworkAI/Matrix-Game.git

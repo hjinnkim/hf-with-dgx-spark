@@ -1,0 +1,8 @@
+/models/*
+!/models/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/outputs/*
+!/outputs/.gitkeep
+/experiments/
+/.venvs/
